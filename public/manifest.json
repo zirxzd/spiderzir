@@ -1,0 +1,22 @@
+{
+  "short_name": "Spiderzir AR",
+  "name": "Spiderzir Live AR Studio",
+  "icons": [
+    {
+      "src": "/mask.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/mask.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#090b10",
+  "theme_color": "#ec4a61",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Browser-based MediaPipe Face Tracking & Live AR Mask Renderer for Windows, Mac, and Android."
+}

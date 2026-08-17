@@ -1,0 +1,16 @@
+{
+  "appId": "com.spiderzir.arstudio",
+  "appName": "Spiderzir AR Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "plugins": {
+    "Camera": {
+      "permissions": ["camera"]
+    }
+  }
+}

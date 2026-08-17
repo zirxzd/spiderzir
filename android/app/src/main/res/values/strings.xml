@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Spiderzir AR Studio</string>
+    <string name="title_activity_main">Spiderzir AR Studio</string>
+    <string name="package_name">com.spiderzir.arstudio</string>
+    <string name="custom_url_scheme">com.spiderzir.arstudio</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Spiderzir — Live AR Studio",
+  "description": "Browser-based MediaPipe Face Tracking & Live AR Mask Renderer with fine calibration controls, photo booth, mask library, and OBS streaming tools.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
